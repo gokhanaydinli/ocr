@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>OCR - Görüntüden Metin Okuma</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>OCR - Görüntüden Metin Okuma</h1>
+    <p>Tesseract.js ile görüntülerden metin çıkarın</p>
+
+    <div class="upload-section">
+        <div id="image-preview"></div>
+        <label for="upload" class="upload-label">
+            <span>📁 Görüntü Seçin</span>
+        </label>
+        <input type="file" id="upload" accept="image/*"/>
+    </div>
+
+    <div class="progress-section">
+        <label for="progress">İşlem Durumu:</label>
+        <progress id="progress" value="0" max="100"></progress>
+        <span id="progress-text">0%</span>
+    </div>
+
+    <div id="stats" class="ocr-stats"></div>
+
+    <div class="output-section">
+        <label for="output">Çıkarılan Metin:</label>
+        <textarea id="output" rows="10" cols="50" placeholder="Görüntü yüklendiğinde metin burada görünecek..." readonly></textarea>
+    </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
